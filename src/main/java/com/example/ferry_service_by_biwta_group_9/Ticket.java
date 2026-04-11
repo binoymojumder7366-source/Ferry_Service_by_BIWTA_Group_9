@@ -37,6 +37,7 @@ public class Ticket implements Serializable {
 
     public void updateStatus(String newStatus) {
         this.status = newStatus;
+        System.out.println("Ticket " + ticketId + " status updated to: " + newStatus);
     }
 
     public int getTicketId() { return ticketId; }

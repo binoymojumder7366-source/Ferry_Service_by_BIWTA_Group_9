@@ -27,20 +27,45 @@ public abstract class Person implements Serializable {
         System.out.println(this.name + " has signed out successfully.");
     }
 
-    public String getPersonId() { return personId; }
-    public void setPersonId(String personId) { this.personId = personId; }
+    public String getPersonId() {
+        return personId;
+    }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public void setPersonId(String personId) {
+        this.personId = personId;
+    }
 
-    public String getEmail() { return email; }
-    public void setEmail(String email) { this.email = email; }
+    public String getName() {
+        return name;
+    }
 
-    public String getPassword() { return password; }
-    public void setPassword(String password) { this.password = password; }
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
 
     @Override
     public String toString() {
-        return "Person{personId='" + personId + "', name='" + name + "', email='" + email + "'}";
+        return "Person{" +
+                "personId='" + personId + '\'' +
+                ", name='" + name + '\'' +
+                ", email='" + email + '\'' +
+                ", password='" + password + '\'' +
+                '}';
     }
 }

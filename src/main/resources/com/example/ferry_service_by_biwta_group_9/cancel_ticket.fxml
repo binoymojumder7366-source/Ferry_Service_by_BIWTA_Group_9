@@ -1,14 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.ferry_service_by_biwta_group_9.CancelTicketController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ferry_service_by_biwta_group_9.CancelTicketController">
+   <children>
+      <Label layoutX="182.0" layoutY="14.0" text="Cancel Ticket">
+         <font>
+            <Font name="Tw Cen MT Condensed Extra Bold" size="46.0" />
+         </font>
+      </Label>
+      <Label layoutX="71.0" layoutY="254.0" text="Cancellation Confirmation :" />
+      <Label layoutX="71.0" layoutY="94.0" text="Ticket ID :" />
+      <Label fx:id="cancellationLabel" layoutX="69.0" layoutY="282.0" prefHeight="110.0" prefWidth="493.0" />
+      <TextField fx:id="ticketIdTextField" layoutX="71.0" layoutY="113.0" prefHeight="19.0" prefWidth="467.0" />
+      <Button layoutX="71.0" layoutY="187.0" mnemonicParsing="false" onAction="#onCancelTicket" prefHeight="42.0" prefWidth="145.0" text="Cancel Ticket" />
+      <Button layoutX="232.0" layoutY="187.0" mnemonicParsing="false" onAction="#onBack" prefHeight="42.0" prefWidth="145.0" text="Back" />
+   </children>
 </AnchorPane>
