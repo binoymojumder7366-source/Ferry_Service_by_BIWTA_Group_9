@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ferry_service_by_biwta_group_9.LoginController">
+   <children>
+      <Label layoutX="68.0" layoutY="130.0" prefHeight="19.0" prefWidth="171.0" text="Select User                          :" />
+      <Label fx:id="enterusernameoruseridTF" layoutX="68.0" layoutY="181.0" prefHeight="19.0" prefWidth="171.0" text="Enter Username Or User ID :" />
+      <Label layoutX="68.0" layoutY="233.0" prefHeight="19.0" prefWidth="171.0" text="Enter Password                   :" />
+      <ComboBox fx:id="userselectcombobox" layoutX="252.0" layoutY="126.0" prefWidth="150.0" />
+      <TextField layoutX="252.0" layoutY="177.0" />
+      <TextField fx:id="EnterPasswordTF" layoutX="252.0" layoutY="229.0" />
+      <Label alignment="CENTER" contentDisplay="BOTTOM" layoutX="131.0" layoutY="31.0" prefHeight="46.0" prefWidth="338.0" text="WELCOME TO BIWTA" textAlignment="CENTER">
+         <font>
+            <Font name="Tw Cen MT Condensed Extra Bold" size="37.0" />
+         </font>
+      </Label>
+      <Button layoutX="286.0" layoutY="286.0" mnemonicParsing="false" onAction="#sigeinButton" prefHeight="36.0" prefWidth="82.0" text="Sige in">
+         <font>
+            <Font name="Verdana" size="13.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
