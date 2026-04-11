@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.ferry_service_by_biwta_group_9.CheckFerryStatusController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ferry_service_by_biwta_group_9.CheckFerryStatusController">
+   <children>
+      <Label layoutX="165.0" layoutY="14.0" text="Check Ferry Status">
+         <font>
+            <Font name="Tw Cen MT Condensed Extra Bold" size="50.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="ferryComboBox" layoutX="86.0" layoutY="123.0" prefHeight="19.0" prefWidth="450.0" />
+      <Button layoutX="85.0" layoutY="180.0" mnemonicParsing="false" onAction="#onCheckStatus" prefHeight="39.0" prefWidth="183.0" text="Check Status" />
+      <Label fx:id="operationalStatusLabel" layoutX="65.0" layoutY="275.0" prefHeight="19.0" prefWidth="400.0" />
+      <Label fx:id="locationLabel" alignment="TOP_LEFT" layoutX="20.0" layoutY="241.0" prefHeight="152.0" prefWidth="571.0" />
+      <Label fx:id="arrivalTimeLabel" layoutX="65.0" layoutY="331.0" prefHeight="27.0" prefWidth="374.0" />
+      <Label layoutX="85.0" layoutY="93.0" text="Ferry ID :" />
+      <Label fx:id="departureTimeLabel" layoutX="66.0" layoutY="301.0" prefHeight="19.0" prefWidth="374.0" />
+      <Label fx:id="statusErrorLabel" layoutX="65.0" layoutY="364.0" prefHeight="27.0" prefWidth="400.0" />
+   </children>
 </AnchorPane>

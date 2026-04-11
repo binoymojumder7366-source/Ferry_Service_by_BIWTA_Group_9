@@ -14,11 +14,11 @@
             <Font name="Tw Cen MT Condensed Extra Bold" size="46.0" />
          </font>
       </Label>
-      <Label layoutX="71.0" layoutY="254.0" text="Cancellation Confirmation :" />
       <Label layoutX="71.0" layoutY="94.0" text="Ticket ID :" />
-      <Label fx:id="cancellationLabel" layoutX="69.0" layoutY="282.0" prefHeight="110.0" prefWidth="493.0" />
+      <Label fx:id="cancellationLabel" alignment="TOP_LEFT" layoutX="282.0" layoutY="282.0" prefHeight="110.0" prefWidth="280.0" />
       <TextField fx:id="ticketIdTextField" layoutX="71.0" layoutY="113.0" prefHeight="19.0" prefWidth="467.0" />
       <Button layoutX="71.0" layoutY="187.0" mnemonicParsing="false" onAction="#onCancelTicket" prefHeight="42.0" prefWidth="145.0" text="Cancel Ticket" />
       <Button layoutX="232.0" layoutY="187.0" mnemonicParsing="false" onAction="#onBack" prefHeight="42.0" prefWidth="145.0" text="Back" />
+      <Label fx:id="cancelStatusLabel" alignment="TOP_LEFT" layoutX="39.0" layoutY="263.0" prefHeight="120.0" prefWidth="518.0" />
    </children>
 </AnchorPane>

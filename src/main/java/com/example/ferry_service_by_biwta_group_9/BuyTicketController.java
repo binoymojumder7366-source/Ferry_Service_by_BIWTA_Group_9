@@ -8,20 +8,6 @@ import javafx.scene.control.DatePicker;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 
-/*
- * ==================== FXML fx:id Reference ====================
- * routeComboBox        -> ComboBox<String>
- * journeyDatePicker    -> DatePicker
- * passengerCountTextField -> TextField
- * buyTicketButton      -> Button  -> onAction="#onBuyTicket"
- * cancelButton         -> Button  -> onAction="#onCancel"
- * confirmationLabel    -> Label
- * ticketIdLabel        -> Label
- * ticketRouteLabel     -> Label
- * ticketDateLabel      -> Label
- * ticketSeatLabel      -> Label
- * =============================================================
- */
 public class BuyTicketController {
     @FXML
     private ComboBox<String> routeComboBox;
@@ -58,7 +44,6 @@ public class BuyTicketController {
         String date = (journeyDatePicker.getValue() != null) ? journeyDatePicker.getValue().toString() : "";
         String countStr = passengerCountTextField.getText();
 
-        // VL Event-4: Validate travel information
         if (route == null || route.isEmpty()) {
             confirmationLabel.setText("Error: Please select a route.");
             confirmationLabel.setStyle("-fx-text-fill: red;");
@@ -82,12 +67,9 @@ public class BuyTicketController {
             return;
         }
 
-        // VR Event-5: Verify seat availability (simulated)
-        // DP Event-6,7: Process and generate ticket (simulated)
         int generatedTicketId = (int)(Math.random() * 90000) + 10000;
         String seatNo = "A" + ((int)(Math.random() * 30) + 1);
 
-        // OP Event-8: Display ticket confirmation
         confirmationLabel.setText("Ticket purchased successfully!");
         confirmationLabel.setStyle("-fx-text-fill: green;");
         ticketIdLabel.setText(String.valueOf(generatedTicketId));
