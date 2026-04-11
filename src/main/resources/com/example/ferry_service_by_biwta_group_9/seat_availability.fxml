@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.ferry_service_by_biwta_group_9.SeatAvailabilityController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ferry_service_by_biwta_group_9.SeatAvailabilityController">
+   <children>
+      <Label layoutX="155.0" layoutY="14.0" text="Check Seat Availability">
+         <font>
+            <Font name="Tw Cen MT Condensed Extra Bold" size="39.0" />
+         </font>
+      </Label>
+      <Label layoutX="70.0" layoutY="101.0" text="Route :" />
+      <Label layoutX="381.0" layoutY="101.0" text="Travel Date :" />
+      <Label fx:id="availabilityLabel" alignment="TOP_LEFT" layoutX="62.0" layoutY="232.0" prefHeight="154.0" prefWidth="517.0" text="Seat Availability Result :" />
+      <Label fx:id="seatNumbersLabel" layoutX="70.0" layoutY="317.0" prefHeight="51.0" prefWidth="458.0" />
+      <Label fx:id="seatCountLabel" layoutX="70.0" layoutY="274.0" prefHeight="42.0" prefWidth="458.0" />
+      <ComboBox fx:id="routeComboBox" layoutX="70.0" layoutY="128.0" prefWidth="150.0" />
+      <DatePicker fx:id="travelDatePicker" layoutX="373.0" layoutY="128.0" />
+      <Button layoutX="255.0" layoutY="187.0" mnemonicParsing="false" onAction="#onCheckAvailability" text="Chack Availability" />
+   </children>
 </AnchorPane>
